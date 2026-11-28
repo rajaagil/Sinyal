@@ -734,5 +734,53 @@
   "signal_name": "MACD bullish cross",
   "projection": 0.009381760230003556,
   "ret": -0.0036864466567374486
+ },
+ {
+  "date": "2026-11-26",
+  "hours": 48,
+  "coin": "DOGE",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.01711623292325463,
+  "ret": 0.024047407089612397
+ },
+ {
+  "date": "2026-11-26",
+  "hours": 48,
+  "coin": "NEAR",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.01711623292325463,
+  "ret": 2.911208151216288e-06
+ },
+ {
+  "date": "2026-11-26",
+  "hours": 48,
+  "coin": "XLM",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.01711623292325463,
+  "ret": -0.01575825037234457
+ },
+ {
+  "date": "2026-11-27",
+  "hours": 24,
+  "coin": "ETH",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.00840503294327056,
+  "ret": -0.025833468144273338
+ },
+ {
+  "date": "2026-11-27",
+  "hours": 24,
+  "coin": "LTC",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.00840503294327056,
+  "ret": 0.007580907398156315
+ },
+ {
+  "date": "2026-11-27",
+  "hours": 24,
+  "coin": "SUI",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.00840503294327056,
+  "ret": 0.0015013416078308896
  }
 ]
