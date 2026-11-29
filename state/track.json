@@ -782,5 +782,53 @@
   "signal_name": "MACD bullish cross",
   "projection": 0.00840503294327056,
   "ret": 0.0015013416078308896
+ },
+ {
+  "date": "2026-11-27",
+  "hours": 48,
+  "coin": "ETH",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.01487445524198904,
+  "ret": -0.031395157433593335
+ },
+ {
+  "date": "2026-11-27",
+  "hours": 48,
+  "coin": "LTC",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.01487445524198904,
+  "ret": -0.01149352831645389
+ },
+ {
+  "date": "2026-11-27",
+  "hours": 48,
+  "coin": "SUI",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.01487445524198904,
+  "ret": -0.024851133995892668
+ },
+ {
+  "date": "2026-11-28",
+  "hours": 24,
+  "coin": "BTC",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.008198155921150058,
+  "ret": -0.009476496361361383
+ },
+ {
+  "date": "2026-11-28",
+  "hours": 24,
+  "coin": "HYPE",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.008198155921150058,
+  "ret": -0.024258951356598165
+ },
+ {
+  "date": "2026-11-28",
+  "hours": 24,
+  "coin": "AVAX",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.008198155921150058,
+  "ret": -0.02402123464280292
  }
 ]
