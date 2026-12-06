@@ -870,5 +870,37 @@
   "signal_name": "Turun tajam 24 jam",
   "projection": 0.004459448980885621,
   "ret": 0.03294939081537018
+ },
+ {
+  "date": "2026-12-04",
+  "hours": 48,
+  "coin": "NEAR",
+  "signal_name": "Momentum 24 jam + volume",
+  "projection": 0.021922213369208004,
+  "ret": -0.20942139545467475
+ },
+ {
+  "date": "2026-12-04",
+  "hours": 48,
+  "coin": "ONDO",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.01645721541183926,
+  "ret": -0.19540653690782228
+ },
+ {
+  "date": "2026-12-04",
+  "hours": 48,
+  "coin": "PUMP",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.008147224137963763,
+  "ret": -0.18947569900544203
+ },
+ {
+  "date": "2026-12-05",
+  "hours": 24,
+  "coin": "ONDO",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.002316887778369679,
+  "ret": -0.023766717122250865
  }
 ]
