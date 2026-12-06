@@ -1024,5 +1024,36 @@
     "decision_end": 1796421600000
    }
   ]
+ },
+ "2026-12-06": {
+  "12": [],
+  "24": [
+   {
+    "coin": "ONDO",
+    "signal_name": "Turun tajam 24 jam",
+    "projection": 0.0018511091194300265,
+    "decision_end": 1796508000000
+   }
+  ],
+  "48": [
+   {
+    "coin": "ONDO",
+    "signal_name": "Turun tajam 24 jam",
+    "projection": 0.012605147187845417,
+    "decision_end": 1796508000000
+   },
+   {
+    "coin": "NEAR",
+    "signal_name": "Turun tajam 24 jam",
+    "projection": 0.010415191073243738,
+    "decision_end": 1796508000000
+   },
+   {
+    "coin": "PUMP",
+    "signal_name": "Turun tajam 24 jam",
+    "projection": 0.0059015091022432435,
+    "decision_end": 1796508000000
+   }
+  ]
  }
 }
