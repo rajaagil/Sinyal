@@ -1055,5 +1055,43 @@
     "decision_end": 1796508000000
    }
   ]
+ },
+ "2026-12-07": {
+  "12": [
+   {
+    "coin": "QNT",
+    "signal_name": "Momentum 24 jam + volume",
+    "projection": 0.00371243167101285,
+    "decision_end": 1796594400000
+   },
+   {
+    "coin": "AAVE",
+    "signal_name": "Momentum 24 jam + volume",
+    "projection": 0.003115218808394984,
+    "decision_end": 1796594400000
+   }
+  ],
+  "24": [
+   {
+    "coin": "AAVE",
+    "signal_name": "Momentum 24 jam + volume",
+    "projection": 0.009545664661925033,
+    "decision_end": 1796594400000
+   },
+   {
+    "coin": "XLM",
+    "signal_name": "MACD bullish cross",
+    "projection": 0.007492013713681846,
+    "decision_end": 1796594400000
+   }
+  ],
+  "48": [
+   {
+    "coin": "QNT",
+    "signal_name": "Momentum 24 jam + volume",
+    "projection": 0.129247044527702,
+    "decision_end": 1796594400000
+   }
+  ]
  }
 }
