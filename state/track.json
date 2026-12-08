@@ -902,5 +902,93 @@
   "signal_name": "Turun tajam 24 jam",
   "projection": 0.002316887778369679,
   "ret": -0.023766717122250865
+ },
+ {
+  "date": "2026-12-05",
+  "hours": 48,
+  "coin": "ONDO",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.01645721541183926,
+  "ret": 0.010914077108004742
+ },
+ {
+  "date": "2026-12-05",
+  "hours": 48,
+  "coin": "NEAR",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.010415191073243738,
+  "ret": -0.024348049837486393
+ },
+ {
+  "date": "2026-12-05",
+  "hours": 48,
+  "coin": "PUMP",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.008147224137963763,
+  "ret": 0.05755801706918473
+ },
+ {
+  "date": "2026-12-06",
+  "hours": 24,
+  "coin": "ONDO",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.0018511091194300265,
+  "ret": 0.03138014351893914
+ },
+ {
+  "date": "2026-12-06",
+  "hours": 48,
+  "coin": "ONDO",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.012605147187845417,
+  "ret": 0.03128930874738867
+ },
+ {
+  "date": "2026-12-06",
+  "hours": 48,
+  "coin": "NEAR",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.010415191073243738,
+  "ret": 0.03788294254519409
+ },
+ {
+  "date": "2026-12-06",
+  "hours": 48,
+  "coin": "PUMP",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.0059015091022432435,
+  "ret": 0.06930783762613468
+ },
+ {
+  "date": "2026-12-07",
+  "hours": 12,
+  "coin": "QNT",
+  "signal_name": "Momentum 24 jam + volume",
+  "projection": 0.00371243167101285,
+  "ret": 0.011712340699021388
+ },
+ {
+  "date": "2026-12-07",
+  "hours": 12,
+  "coin": "AAVE",
+  "signal_name": "Momentum 24 jam + volume",
+  "projection": 0.003115218808394984,
+  "ret": 0.005922041105598911
+ },
+ {
+  "date": "2026-12-07",
+  "hours": 24,
+  "coin": "AAVE",
+  "signal_name": "Momentum 24 jam + volume",
+  "projection": 0.009545664661925033,
+  "ret": 0.005567682494684648
+ },
+ {
+  "date": "2026-12-07",
+  "hours": 24,
+  "coin": "XLM",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.007492013713681846,
+  "ret": 0.055942751304933536
  }
 ]
