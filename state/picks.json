@@ -1098,5 +1098,29 @@
   "12": [],
   "24": [],
   "48": []
+ },
+ "2026-12-09": {
+  "12": [],
+  "24": [
+   {
+    "coin": "ADA",
+    "signal_name": "MACD bullish cross",
+    "projection": 0.007923986317601115,
+    "decision_end": 1796767200000
+   },
+   {
+    "coin": "SHIB",
+    "signal_name": "MACD bullish cross",
+    "projection": 0.007923986317601115,
+    "decision_end": 1796767200000
+   },
+   {
+    "coin": "CRO",
+    "signal_name": "MACD bullish cross",
+    "projection": 0.007923986317601115,
+    "decision_end": 1796767200000
+   }
+  ],
+  "48": []
  }
 }
