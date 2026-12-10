@@ -990,5 +990,37 @@
   "signal_name": "MACD bullish cross",
   "projection": 0.007492013713681846,
   "ret": 0.055942751304933536
+ },
+ {
+  "date": "2026-12-07",
+  "hours": 48,
+  "coin": "QNT",
+  "signal_name": "Momentum 24 jam + volume",
+  "projection": 0.129247044527702,
+  "ret": 0.009657389789515584
+ },
+ {
+  "date": "2026-12-09",
+  "hours": 24,
+  "coin": "ADA",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.007923986317601115,
+  "ret": 0.009621857242936075
+ },
+ {
+  "date": "2026-12-09",
+  "hours": 24,
+  "coin": "SHIB",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.007923986317601115,
+  "ret": -0.0009696969696970613
+ },
+ {
+  "date": "2026-12-09",
+  "hours": 24,
+  "coin": "CRO",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.007923986317601115,
+  "ret": 0.03844336105534851
  }
 ]
