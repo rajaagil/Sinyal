@@ -1122,5 +1122,48 @@
    }
   ],
   "48": []
+ },
+ "2026-12-10": {
+  "12": [],
+  "24": [
+   {
+    "coin": "ETH",
+    "signal_name": "MACD bullish cross",
+    "projection": 0.007968350778056485,
+    "decision_end": 1796853600000
+   },
+   {
+    "coin": "BCH",
+    "signal_name": "MACD bullish cross",
+    "projection": 0.007968350778056485,
+    "decision_end": 1796853600000
+   },
+   {
+    "coin": "AVAX",
+    "signal_name": "MACD bullish cross",
+    "projection": 0.007968350778056485,
+    "decision_end": 1796853600000
+   }
+  ],
+  "48": [
+   {
+    "coin": "ETH",
+    "signal_name": "MACD bullish cross",
+    "projection": 0.013443727195040275,
+    "decision_end": 1796853600000
+   },
+   {
+    "coin": "BCH",
+    "signal_name": "MACD bullish cross",
+    "projection": 0.013443727195040275,
+    "decision_end": 1796853600000
+   },
+   {
+    "coin": "AVAX",
+    "signal_name": "MACD bullish cross",
+    "projection": 0.013443727195040275,
+    "decision_end": 1796853600000
+   }
+  ]
  }
 }
