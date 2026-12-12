@@ -1046,5 +1046,29 @@
   "signal_name": "MACD bullish cross",
   "projection": 0.007968350778056485,
   "ret": -0.03463873983036192
+ },
+ {
+  "date": "2026-12-10",
+  "hours": 48,
+  "coin": "ETH",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.013443727195040275,
+  "ret": -0.04658588373987527
+ },
+ {
+  "date": "2026-12-10",
+  "hours": 48,
+  "coin": "BCH",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.013443727195040275,
+  "ret": 0.024231877823187812
+ },
+ {
+  "date": "2026-12-10",
+  "hours": 48,
+  "coin": "AVAX",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.013443727195040275,
+  "ret": -0.02321412497836239
  }
 ]
