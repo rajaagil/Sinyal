@@ -1,16 +1,4 @@
 {
- "2026-10-14": {
-  "12": [],
-  "24": [],
-  "48": [
-   {
-    "coin": "QNT",
-    "signal_name": "Turun tajam 24 jam",
-    "projection": 0.02615323580671862,
-    "decision_end": 1791928800000
-   }
-  ]
- },
  "2026-10-15": {
   "12": [],
   "24": [],
@@ -1189,5 +1177,23 @@
     "decision_end": 1797026400000
    }
   ]
+ },
+ "2026-12-13": {
+  "12": [],
+  "24": [
+   {
+    "coin": "BTC",
+    "signal_name": "MACD bullish cross",
+    "projection": 0.006751542573385416,
+    "decision_end": 1797112800000
+   },
+   {
+    "coin": "QNT",
+    "signal_name": "MACD bullish cross",
+    "projection": 0.006751542573385416,
+    "decision_end": 1797112800000
+   }
+  ],
+  "48": []
  }
 }
