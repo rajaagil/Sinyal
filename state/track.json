@@ -1070,5 +1070,37 @@
   "signal_name": "MACD bullish cross",
   "projection": 0.013443727195040275,
   "ret": -0.02321412497836239
+ },
+ {
+  "date": "2026-12-11",
+  "hours": 48,
+  "coin": "NEAR",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.010287200030458129,
+  "ret": -0.04744171474420211
+ },
+ {
+  "date": "2026-12-12",
+  "hours": 24,
+  "coin": "XRP",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.007158526304194664,
+  "ret": 0.007769270563890322
+ },
+ {
+  "date": "2026-12-12",
+  "hours": 24,
+  "coin": "LTC",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.007158526304194664,
+  "ret": 0.0278883778297403
+ },
+ {
+  "date": "2026-12-12",
+  "hours": 24,
+  "coin": "UNI",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.007158526304194664,
+  "ret": 0.016889398097572842
  }
 ]
