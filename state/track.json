@@ -1102,5 +1102,37 @@
   "signal_name": "MACD bullish cross",
   "projection": 0.007158526304194664,
   "ret": 0.016889398097572842
+ },
+ {
+  "date": "2026-12-12",
+  "hours": 48,
+  "coin": "ONDO",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.012903271599770023,
+  "ret": -0.018749942383037618
+ },
+ {
+  "date": "2026-12-12",
+  "hours": 48,
+  "coin": "PUMP",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.00706451592266279,
+  "ret": 0.011627661386475866
+ },
+ {
+  "date": "2026-12-13",
+  "hours": 24,
+  "coin": "BTC",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.006751542573385416,
+  "ret": -0.008179658937666031
+ },
+ {
+  "date": "2026-12-13",
+  "hours": 24,
+  "coin": "QNT",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.006751542573385416,
+  "ret": -0.058525540493348904
  }
 ]
