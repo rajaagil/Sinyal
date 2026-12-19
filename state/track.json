@@ -1158,5 +1158,13 @@
   "signal_name": "Turun tajam 24 jam",
   "projection": 0.007559432601925813,
   "ret": 0.04449747099077661
+ },
+ {
+  "date": "2026-12-17",
+  "hours": 48,
+  "coin": "XLM",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.0017281109516469899,
+  "ret": 0.04008516653414618
  }
 ]
