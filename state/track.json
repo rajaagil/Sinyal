@@ -1166,5 +1166,21 @@
   "signal_name": "Turun tajam 24 jam",
   "projection": 0.0017281109516469899,
   "ret": 0.04008516653414618
+ },
+ {
+  "date": "2026-12-20",
+  "hours": 24,
+  "coin": "HYPE",
+  "signal_name": "EMA 9/21 cross",
+  "projection": 0.011355228928969207,
+  "ret": -0.004421394816843668
+ },
+ {
+  "date": "2026-12-20",
+  "hours": 24,
+  "coin": "LTC",
+  "signal_name": "EMA 9/21 cross",
+  "projection": 0.011355228928969207,
+  "ret": -0.029810541568556444
  }
 ]
