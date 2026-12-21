@@ -1,16 +1,4 @@
 {
- "2026-10-22": {
-  "12": [],
-  "24": [],
-  "48": [
-   {
-    "coin": "QNT",
-    "signal_name": "Momentum 24 jam + volume",
-    "projection": 0.1284439426277266,
-    "decision_end": 1792620000000
-   }
-  ]
- },
  "2026-10-23": {
   "12": [],
   "24": [],
@@ -1187,5 +1175,23 @@
    }
   ],
   "48": []
+ },
+ "2026-12-21": {
+  "12": [],
+  "24": [],
+  "48": [
+   {
+    "coin": "ONDO",
+    "signal_name": "Turun tajam 24 jam",
+    "projection": 0.012934674612370625,
+    "decision_end": 1797804000000
+   },
+   {
+    "coin": "CRO",
+    "signal_name": "Turun tajam 24 jam",
+    "projection": 0.008980126386112381,
+    "decision_end": 1797804000000
+   }
+  ]
  }
 }
