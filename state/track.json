@@ -1182,5 +1182,13 @@
   "signal_name": "EMA 9/21 cross",
   "projection": 0.011355228928969207,
   "ret": -0.029810541568556444
+ },
+ {
+  "date": "2026-12-22",
+  "hours": 12,
+  "coin": "HBAR",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.006590668305808856,
+  "ret": -0.002783374256199341
  }
 ]
