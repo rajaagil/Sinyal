@@ -1,28 +1,4 @@
 {
- "2026-10-23": {
-  "12": [],
-  "24": [],
-  "48": [
-   {
-    "coin": "CRO",
-    "signal_name": "Turun tajam 24 jam",
-    "projection": 0.015099514354426573,
-    "decision_end": 1792706400000
-   },
-   {
-    "coin": "NEAR",
-    "signal_name": "Turun tajam 24 jam",
-    "projection": 0.007499709168474148,
-    "decision_end": 1792706400000
-   },
-   {
-    "coin": "DOGE",
-    "signal_name": "Turun tajam 24 jam",
-    "projection": 0.005425384927153263,
-    "decision_end": 1792706400000
-   }
-  ]
- },
  "2026-10-24": {
   "12": [],
   "24": [],
@@ -1191,6 +1167,50 @@
     "signal_name": "Turun tajam 24 jam",
     "projection": 0.008980126386112381,
     "decision_end": 1797804000000
+   }
+  ]
+ },
+ "2026-12-22": {
+  "12": [
+   {
+    "coin": "HBAR",
+    "signal_name": "Turun tajam 24 jam",
+    "projection": 0.006590668305808856,
+    "decision_end": 1797890400000
+   }
+  ],
+  "24": [
+   {
+    "coin": "HBAR",
+    "signal_name": "Turun tajam 24 jam",
+    "projection": 0.014383013331705425,
+    "decision_end": 1797890400000
+   },
+   {
+    "coin": "BCH",
+    "signal_name": "Turun tajam 24 jam",
+    "projection": 0.0013124432983815486,
+    "decision_end": 1797890400000
+   }
+  ],
+  "48": [
+   {
+    "coin": "ONDO",
+    "signal_name": "Turun tajam 24 jam",
+    "projection": 0.013929143598593175,
+    "decision_end": 1797890400000
+   },
+   {
+    "coin": "HBAR",
+    "signal_name": "Turun tajam 24 jam",
+    "projection": 0.01293543393780852,
+    "decision_end": 1797890400000
+   },
+   {
+    "coin": "NEAR",
+    "signal_name": "Turun tajam 24 jam",
+    "projection": 0.008054912321660813,
+    "decision_end": 1797890400000
    }
   ]
  }
