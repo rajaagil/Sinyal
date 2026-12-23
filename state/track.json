@@ -1190,5 +1190,37 @@
   "signal_name": "Turun tajam 24 jam",
   "projection": 0.006590668305808856,
   "ret": -0.002783374256199341
+ },
+ {
+  "date": "2026-12-21",
+  "hours": 48,
+  "coin": "ONDO",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.012934674612370625,
+  "ret": -0.15858146289939257
+ },
+ {
+  "date": "2026-12-21",
+  "hours": 48,
+  "coin": "CRO",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.008980126386112381,
+  "ret": 0.011206812652068136
+ },
+ {
+  "date": "2026-12-22",
+  "hours": 24,
+  "coin": "HBAR",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.014383013331705425,
+  "ret": 0.03289694073926608
+ },
+ {
+  "date": "2026-12-22",
+  "hours": 24,
+  "coin": "BCH",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.0013124432983815486,
+  "ret": 0.06433570412517775
  }
 ]
