@@ -1246,5 +1246,21 @@
   "signal_name": "Turun tajam 24 jam",
   "projection": 0.008054912321660813,
   "ret": 0.00965831225569103
+ },
+ {
+  "date": "2026-12-24",
+  "hours": 48,
+  "coin": "QNT",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.0064711077750891025,
+  "ret": 0.02140844068399517
+ },
+ {
+  "date": "2026-12-25",
+  "hours": 24,
+  "coin": "NEAR",
+  "signal_name": "MACD bullish cross",
+  "projection": 0.00496729507108914,
+  "ret": -0.0011009321618125033
  }
 ]
