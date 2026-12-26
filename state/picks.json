@@ -1,16 +1,4 @@
 {
- "2026-10-27": {
-  "12": [],
-  "24": [],
-  "48": [
-   {
-    "coin": "QNT",
-    "signal_name": "Momentum 24 jam + volume",
-    "projection": 0.11919625820099841,
-    "decision_end": 1793052000000
-   }
-  ]
- },
  "2026-10-28": {
   "12": [],
   "24": [
@@ -1212,6 +1200,18 @@
     "signal_name": "Breakout 20 hari + volume",
     "projection": 0.04445807774432581,
     "decision_end": 1798149600000
+   }
+  ]
+ },
+ "2026-12-26": {
+  "12": [],
+  "24": [],
+  "48": [
+   {
+    "coin": "PUMP",
+    "signal_name": "Breakout 20 hari + volume",
+    "projection": 0.04445807774432581,
+    "decision_end": 1798236000000
    }
   ]
  }
