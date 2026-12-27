@@ -1262,5 +1262,13 @@
   "signal_name": "MACD bullish cross",
   "projection": 0.00496729507108914,
   "ret": -0.0011009321618125033
+ },
+ {
+  "date": "2026-12-25",
+  "hours": 48,
+  "coin": "PUMP",
+  "signal_name": "Breakout 20 hari + volume",
+  "projection": 0.04445807774432581,
+  "ret": -0.0003655077031938757
  }
 ]
