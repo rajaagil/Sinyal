@@ -1270,5 +1270,13 @@
   "signal_name": "Breakout 20 hari + volume",
   "projection": 0.04445807774432581,
   "ret": -0.0003655077031938757
+ },
+ {
+  "date": "2026-12-26",
+  "hours": 48,
+  "coin": "PUMP",
+  "signal_name": "Breakout 20 hari + volume",
+  "projection": 0.04445807774432581,
+  "ret": 0.06627301910180217
  }
 ]
