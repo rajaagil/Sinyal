@@ -1,41 +1,4 @@
 {
- "2026-10-30": {
-  "12": [],
-  "24": [
-   {
-    "coin": "HYPE",
-    "signal_name": "EMA 9/21 cross",
-    "projection": 0.009226231697674865,
-    "decision_end": 1793311200000
-   },
-   {
-    "coin": "ONDO",
-    "signal_name": "Turun tajam 24 jam",
-    "projection": 0.0015326056605489168,
-    "decision_end": 1793311200000
-   }
-  ],
-  "48": [
-   {
-    "coin": "CRO",
-    "signal_name": "Turun tajam 24 jam",
-    "projection": 0.01602716418701206,
-    "decision_end": 1793311200000
-   },
-   {
-    "coin": "NEAR",
-    "signal_name": "Turun tajam 24 jam",
-    "projection": 0.00893483928056661,
-    "decision_end": 1793311200000
-   },
-   {
-    "coin": "SHIB",
-    "signal_name": "Turun tajam 24 jam",
-    "projection": 0.005630263096125642,
-    "decision_end": 1793311200000
-   }
-  ]
- },
  "2026-10-31": {
   "12": [],
   "24": [],
@@ -1155,6 +1118,31 @@
     "signal_name": "Breakout 20 hari + volume",
     "projection": 0.04504979531012224,
     "decision_end": 1798408800000
+   }
+  ]
+ },
+ "2026-12-29": {
+  "12": [],
+  "24": [
+   {
+    "coin": "LTC",
+    "signal_name": "Turun tajam 24 jam",
+    "projection": 0.002385635121985032,
+    "decision_end": 1798495200000
+   }
+  ],
+  "48": [
+   {
+    "coin": "ONDO",
+    "signal_name": "Turun tajam 24 jam",
+    "projection": 0.011557616899452665,
+    "decision_end": 1798495200000
+   },
+   {
+    "coin": "CRO",
+    "signal_name": "Turun tajam 24 jam",
+    "projection": 0.010383095960053322,
+    "decision_end": 1798495200000
    }
   ]
  }
