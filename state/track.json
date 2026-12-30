@@ -1278,5 +1278,21 @@
   "signal_name": "Breakout 20 hari + volume",
   "projection": 0.04445807774432581,
   "ret": 0.06627301910180217
+ },
+ {
+  "date": "2026-12-28",
+  "hours": 48,
+  "coin": "PUMP",
+  "signal_name": "Breakout 20 hari + volume",
+  "projection": 0.04504979531012224,
+  "ret": 0.0099276593217319
+ },
+ {
+  "date": "2026-12-29",
+  "hours": 24,
+  "coin": "LTC",
+  "signal_name": "Turun tajam 24 jam",
+  "projection": 0.002385635121985032,
+  "ret": -0.0037730024213076217
  }
 ]
