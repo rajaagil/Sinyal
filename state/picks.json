@@ -1,22 +1,4 @@
 {
- "2026-11-03": {
-  "12": [],
-  "24": [],
-  "48": [
-   {
-    "coin": "NEAR",
-    "signal_name": "Turun tajam 24 jam",
-    "projection": 0.01014242454385044,
-    "decision_end": 1793656800000
-   },
-   {
-    "coin": "PUMP",
-    "signal_name": "Turun tajam 24 jam",
-    "projection": 0.0039958057100571865,
-    "decision_end": 1793656800000
-   }
-  ]
- },
  "2026-11-04": {
   "12": [],
   "24": [],
@@ -1130,6 +1112,38 @@
     "signal_name": "Turun tajam 24 jam",
     "projection": 0.011628086152403483,
     "decision_end": 1798754400000
+   }
+  ]
+ },
+ "2027-01-02": {
+  "12": [
+   {
+    "coin": "QNT",
+    "signal_name": "Momentum 24 jam + volume",
+    "projection": 0.005251747970704245,
+    "decision_end": 1798840800000
+   }
+  ],
+  "24": [
+   {
+    "coin": "ONDO",
+    "signal_name": "MACD bullish cross",
+    "projection": 0.00803604203939287,
+    "decision_end": 1798840800000
+   }
+  ],
+  "48": [
+   {
+    "coin": "QNT",
+    "signal_name": "Momentum 24 jam + volume",
+    "projection": 0.13365194923403786,
+    "decision_end": 1798840800000
+   },
+   {
+    "coin": "ONDO",
+    "signal_name": "MACD bullish cross",
+    "projection": 0.014048099762080086,
+    "decision_end": 1798840800000
    }
   ]
  }
